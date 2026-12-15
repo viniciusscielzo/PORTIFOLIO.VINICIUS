@@ -11,12 +11,12 @@ const whatsapp=(message:string)=>whatsappBase+encodeURIComponent(message);
 const mainMessage="Olá, VS Studio! Gostaria de conversar sobre um projeto para minha empresa.";
 
 const projects=[
+ {id:"atsoc",title:"ATSOC",category:"Serviços para provedores",image:"/projects/atsoc-2026.webp",kind:"Projeto criado do zero",live:"https://www.atsoc.com.br/"},
  {id:"jose-paulino-contabilidade",title:"José Paulino Contabilidade",category:"Contabilidade",image:"/projects/jose-paulino-contabilidade.png",kind:"Projeto criado do zero",live:"https://josepaulinocontabilidade.com.br/"},
  {id:"clinica-zauli",title:"Clínica Zauli",category:"Odontologia",image:"/projects/clinica-zauli.png",kind:"Projeto criado do zero",live:"https://clinicazauli-el3c.vercel.app/"},
  {id:"meu-mundo-colorido",title:"Meu Mundo Colorido",category:"Educação infantil",image:"/projects/meu-mundo-colorido.png",kind:"Projeto criado do zero",live:"https://meumundocolorido.vercel.app/"},
- {id:"wi-fiber",title:"WI-FIBER",category:"Telecom",image:"/projects/wi-fiber.png",kind:"Redesign de site existente",live:"https://wi-fiber.vercel.app/"},
- {id:"atsoc",title:"ATSOC",category:"Serviços para provedores",image:"/projects/atsoc.png",kind:"Projeto criado do zero",live:"https://www.atsoc.com.br/"}
-].filter(project => project.id !== "atsoc");
+ {id:"wi-fiber",title:"WI-FIBER",category:"Telecom",image:"/projects/wi-fiber.png",kind:"Redesign de site existente",live:"https://wi-fiber.vercel.app/"}
+];
 const services=[
  ["01","Sites institucionais","Sites completos para apresentar sua empresa, serviços, diferenciais e canais de contato com clareza e profissionalismo."],
  ["02","Landing pages","Páginas direcionadas para campanhas, lançamentos ou ofertas, com estrutura focada em gerar contatos e oportunidades."],
